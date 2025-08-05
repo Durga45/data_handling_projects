@@ -1,0 +1,16 @@
+id,name,email,location,is_active
+1,Amit Sharma,amit.sharma@example.com,Delhi,True
+2,Sneha Verma,sneha.verma@example.com,Mumbai,False
+3,Raj Patel,raj.patel@example.com,Ahmedabad,True
+4,Pooja Singh,pooja.singh@example.com,Lucknow,True
+5,Vikram Reddy,vikram.reddy@example.com,Hyderabad,False
+6,Neha Jain,neha.jain@example.com,Jaipur,True
+7,Ankit Mehta,ankit.mehta@example.com,Chandigarh,True
+8,Divya Kapoor,divya.kapoor@example.com,Pune,False
+9,Karan Thakur,karan.thakur@example.com,Shimla,True
+10,Meera Joshi,meera.joshi@example.com,Surat,True
+11,Arjun Yadav,arjun.yadav@example.com,Varanasi,False
+12,Sonal Bhatia,sonal.bhatia@example.com,Bhopal,True
+13,Ravi Desai,ravi.desai@example.com,Rajkot,False
+14,Isha Khan,isha.khan@example.com,Kolkata,True
+15,Mohit Malhotra,mohit.malhotra@example.com,Gurgaon,True

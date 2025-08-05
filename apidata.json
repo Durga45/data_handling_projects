@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "name": "Amit Sharma",
+    "email": "amit.sharma@example.com",
+    "location": "Delhi",
+    "is_active": true
+  },
+  {
+    "id": 2,
+    "name": "Sneha Verma",
+    "email": "sneha.verma@example.com",
+    "location": "Mumbai",
+    "is_active": false
+  },
+  {
+    "id": 3,
+    "name": "Raj Patel",
+    "email": "raj.patel@example.com",
+    "location": "Ahmedabad",
+    "is_active": true
+  },
+  {
+    "id": 4,
+    "name": "Pooja Singh",
+    "email": "pooja.singh@example.com",
+    "location": "Lucknow",
+    "is_active": true
+  },
+  {
+    "id": 5,
+    "name": "Vikram Reddy",
+    "email": "vikram.reddy@example.com",
+    "location": "Hyderabad",
+    "is_active": false
+  },
+  {
+    "id": 6,
+    "name": "Neha Jain",
+    "email": "neha.jain@example.com",
+    "location": "Jaipur",
+    "is_active": true
+  },
+  {
+    "id": 7,
+    "name": "Ankit Mehta",
+    "email": "ankit.mehta@example.com",
+    "location": "Chandigarh",
+    "is_active": true
+  },
+  {
+    "id": 8,
+    "name": "Divya Kapoor",
+    "email": "divya.kapoor@example.com",
+    "location": "Pune",
+    "is_active": false
+  },
+  {
+    "id": 9,
+    "name": "Karan Thakur",
+    "email": "karan.thakur@example.com",
+    "location": "Shimla",
+    "is_active": true
+  },
+  {
+    "id": 10,
+    "name": "Meera Joshi",
+    "email": "meera.joshi@example.com",
+    "location": "Surat",
+    "is_active": true
+  },
+  {
+    "id": 11,
+    "name": "Arjun Yadav",
+    "email": "arjun.yadav@example.com",
+    "location": "Varanasi",
+    "is_active": false
+  },
+  {
+    "id": 12,
+    "name": "Sonal Bhatia",
+    "email": "sonal.bhatia@example.com",
+    "location": "Bhopal",
+    "is_active": true
+  },
+  {
+    "id": 13,
+    "name": "Ravi Desai",
+    "email": "ravi.desai@example.com",
+    "location": "Rajkot",
+    "is_active": false
+  },
+  {
+    "id": 14,
+    "name": "Isha Khan",
+    "email": "isha.khan@example.com",
+    "location": "Kolkata",
+    "is_active": true
+  },
+  {
+    "id": 15,
+    "name": "Mohit Malhotra",
+    "email": "mohit.malhotra@example.com",
+    "location": "Gurgaon",
+    "is_active": true
+  }
+]

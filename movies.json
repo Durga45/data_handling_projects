@@ -1,0 +1,22 @@
+[
+  {
+    "title": "matrix",
+    "genre": "action",
+    "rating": 8.0
+  },
+  {
+    "title": "demon slayer",
+    "genre": "action",
+    "rating": 10.0
+  },
+  {
+    "title": "dragon ballz",
+    "genre": "action",
+    "rating": 9.0
+  },
+  {
+    "title": "fast and furious",
+    "genre": "adventure",
+    "rating": 7.0
+  }
+]
